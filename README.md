@@ -15,9 +15,7 @@ Free-Proxies (Unlock a World of Possibilities with Free Proxies!)
 
 -----
  *  Date   : 2024/07/13
- *  Author : **__Abdul Moez__**
  *  Version : 0.3
- *  Study  : UnderGraduate in GCU Lahore, Pakistan
 ----
 Change Logs
 ----
